@@ -1,0 +1,472 @@
+/* Reset */
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+     padding-top: 80px; /* same as navbar height */
+}
+
+:root {
+    --header-shadow-color: #00000029;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navbar */
+nav {
+    background-color: #319986;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* center ul */
+    position: fixed;   /* 🔹 make navbar fixed */
+    top: 0;            /* stick to top */
+    left: 0;
+    width: 100%;       /* full width */
+    z-index: 1000;     /* stay above other content */
+    box-shadow: 0 4px 4px var(--header-shadow-color);
+}
+
+
+label.logo {
+    position: absolute;
+    left: 20px;
+    /* keep logo left */
+    color: white;
+    font-size: 25px;
+    line-height: 80px;
+    font-weight: bold;
+}
+
+.logo-head {
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    /* keeps items centered */
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    height: 80px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+    font-size: 14px;
+    line-height: 80px;
+
+}
+
+.ab {
+    font-size: 18px;
+}
+
+nav ul li a {
+    color: aliceblue;
+    padding: 2px;
+    border-radius: 4px;
+    transition: 0.3s;
+    font-weight: 600;
+
+}
+
+a.active,
+a:hover {
+    color: black;
+
+}
+
+/* Hamburger icon */
+.checkbtn {
+    font-size: 30px;
+    color: aliceblue;
+    float: right;
+    line-height: 80px;
+    cursor: pointer;
+    display: none;
+    position: absolute;
+    right: 20px;
+}
+
+#check {
+    display: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Media Queries */
+
+/* Tablet */
+@media (max-width: 900px) {
+    label.logo {
+        font-size: 24px;
+        padding-left: 50px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .checkbtn {
+        display: block;
+    }
+
+    nav ul {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background-color: black;
+        top: 80px;
+        right: -100%;
+        /* 🔹 start hidden on the right */
+        left: auto;
+        display: flex;
+        flex-direction: column;
+        /* stack items */
+        justify-content: center;
+        /* center vertically */
+        align-items: center;
+        /* center horizontally */
+        transition: all 0.5s;
+    }
+
+    nav ul li {
+        margin: 20px 0;
+        line-height: normal;
+    }
+
+    nav ul li a {
+        font-size: 20px;
+    }
+
+    #check:checked~ul {
+        right: 0;
+    }
+
+    nav img {
+        margin-left: 0px;
+        margin-right: 0px;
+
+    }
+}
+
+.logo-head {
+    color: #e5026b;
+}
+
+/* nav img{
+  margin-left: 40px;
+    border-radius: 50%;
+    padding:8px;
+    border: 1px solid #FFFFF0;
+    margin-right: 5px;
+    
+} */
+.ab {
+    color: white;
+}
+
+.box3 {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 20px 0px;
+}
+
+
+.sidebar ul li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar ul li:hover {
+    background: #f8f9fa;
+    border-radius: 6px;
+    padding-left: 10px;
+}
+
+#recSlider {
+    scroll-behavior: smooth;
+    white-space: nowrap;
+    padding-bottom: 5px;
+}
+
+.list-unstyled {
+    text-align: center;
+}
+
+.sild-img {
+    height: 200px;
+
+}
+
+#recSlider {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 20px;
+    padding-bottom: 10px;
+}
+
+#recSlider::-webkit-scrollbar {
+    display: none;
+}
+
+/* ✅ Let the card grow to fit image + text */
+.profile-card {
+  width: 140px;        /* keep your width */
+  flex: 0 0 auto;      /* keep in the slider row */
+  height: auto !important;   /* override any fixed height */
+  overflow: visible !important; /* make sure text isn't clipped */
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* ✅ Make all images the same taller height */
+.profile-img {
+  width: 100%;
+  height: 180px;       /* increase or reduce as you like */
+  object-fit: cover;   /* crop nicely */
+  border-radius: 10px; /* optional */
+  display: block;
+}
+
+/* (Optional) tighten text spacing */
+.profile-card .card-body p {
+  margin: 2px 0;
+  font-size: 13px;
+}
+
+
+
+
+
+.card-body p {
+  margin: 2px 0;
+}
+
+.card-body p.fw-bold {
+  font-size: 14px;
+}
+
+.card-body p.text-muted {
+  font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -- */
+
+
+/* --footer */
+.sec2 {
+    min-height: 550px;
+    width: 100%;
+    background-color: rgb(207, 226, 255)
+}
+
+.homt-opt {
+    content: '';
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 123px;
+    height: 50px;
+    background-size: x;
+    background-position: center right;
+}
+
+
+.box25 {
+    text-align: center;
+}
+
+.hrline2 {
+    width: 500px;
+    background-color: grey;
+    height: 2px;
+    margin: 20px 0px;
+}
+
+.box22 {
+    text-align: center;
+    background: rgb(255, 22, 108);
+    width: 70%;
+    margin: -50px auto 0px;
+    display: table;
+    padding: 30px 20px 20px;
+    border-radius: 5px;
+
+}
+
+.front-secondimage {
+    border: 13px solid white;
+    position: absolute;
+    width: 60%;
+    left: 30%;
+    bottom: 0px;
+    border-radius: 0px 80px 8px;
+
+}
+
+.foot-supp h2 {
+    text-align: center;
+    width: 100%;
+    font-size: 19px;
+    font-weight: 500;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    font-family: 'Cinzel Decorative';
+}
+
+
+
+.bf {
+    color: white;
+    font-size: 16px;
+    /* icon size */
+    width: 40px;
+    /* equal width */
+    height: 40px;
+    /* equal height */
+    border-radius: 50%;
+    /* circle */
+    background-color: blue;
+    display: inline-flex;
+    /* flex for centering */
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+
+
+}
+
+.bg {
+    color: white;
+    font-size: 16px;
+    /* icon size */
+    width: 40px;
+    /* equal width */
+    height: 40px;
+    /* equal height */
+    border-radius: 50%;
+    /* circle */
+    background-color: black;
+    display: inline-flex;
+    /* flex for centering */
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+
+
+}
+
+.bk {
+    color: white;
+    font-size: 16px;
+    /* icon size */
+    width: 40px;
+    /* equal width */
+    height: 40px;
+    /* equal height */
+    border-radius: 50%;
+    /* circle */
+    background-color: red;
+    display: inline-flex;
+    /* flex for centering */
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+}
+
+
+
+.bh {
+    color: white;
+    font-size: 16px;
+    /* icon size */
+    width: 40px;
+    /* equal width */
+    height: 40px;
+    /* equal height */
+    border-radius: 50%;
+    /* circle */
+    background-color: #E1306C;
+    display: inline-flex;
+    /* flex for centering */
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+}
+
+
+.box10 {
+    margin-top: 60px;
+}
+
+.box10 h4 {
+    margin-top: 80px;
+}
+
+.box11 {
+    text-align: center;
+
+
+}
+
+.box25 {
+    text-align: center;
+}
+
+
+/* -- */
+
+
+/* sec3 */
+
+.sec3{
+    min-height: 400px;
+}
+
+
+
+/* -- */
+
+
+/* --matches */
+
+
+
+
+
+/* -- */

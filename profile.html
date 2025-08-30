@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrimony Form</title>
+
+    <!-- Bootstrap CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+        body {
+            background: #faf7f5;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Accordion Header */
+        .accordion-button {
+            background: #fff7f2;
+            color: #000;
+            font-weight: bold;
+        }
+
+        /* Field Box */
+        .field-box {
+            background: #fff;
+            border-radius: 10px;
+            padding: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .field-box label {
+            font-weight: 500;
+            margin-right: 10px;
+        }
+
+        .field-box .form-control,
+        .field-box .form-select {
+            border: none;
+            box-shadow: none;
+        }
+
+        /* Icon */
+        .icon-btn {
+            position: absolute;
+            right: 15px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <i class="bi bi-list" style="font-size:24px"></i>
+        </label>
+
+        <label for="" class="logo">
+            <!-- <img src="logo-img.png" alt="" height="20px"> -->
+            <span class="logo-head"> Forever</span>
+            Mangalyam</label>
+        <ul>
+            <li><i class="bi bi-house-heart-fill ab"></i><a href="index.html">Home</a></li>
+            <li><i class="bi bi-people-fill ab"></i><a href="matches.html">Matches</a></li>
+            <li><i class="bi bi-person-heart ab"></i><a href="">interests</a></li>
+            <li><i class="bi bi-dice-4-fill ab"></i><a href="service.html">Services</a></li>
+            <li><i class="bi bi-search-heart ab"></i><a href="">Search</a></li>
+            <li><i class="bi bi-bell ab"></i><a href="">Notifications</a></li>
+            <li><a href="">Logout</a></li>
+
+        </ul>
+    </nav>
+    <div class="container mt-2">
+        <div class="row">
+            <!-- Profile Image -->
+            <div class="col-md-4 text-center">
+                <div class="box10 p-3">
+                    <img src="default.png" class="img-fluid rounded-circle shadow" alt="Profile Image"
+                        style="max-width: 200px;">
+                </div>
+            </div>
+
+            <!-- Profile Form -->
+            <div class="col-md-8">
+                <div class="box10 p-4 shadow-sm rounded bg-white">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="Last name" class="form-label">Last Name</label>
+                            <input type="text" id="name" name="name" class="form-control"
+                                placeholder="Enter your Last name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control"
+                                placeholder="Enter your email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-control"
+                                placeholder="Enter your phone number">
+                        </div>
+
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container my-4">
+        <div class="accordion" id="accordionExample">
+
+            <!-- Personal Details -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#personalDetails" aria-expanded="true">
+                        Personal Details
+                    </button>
+                </h2>
+                <div id="personalDetails" class="accordion-collapse collapse show">
+                    <div class="accordion-body bg-light">
+                        <div class="row g-3">
+
+
+
+                            <!-- Gender -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Gender</label>
+                                <select class="form-select">
+                                    <option>Select Gender</option>
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                </select>
+                                <i class="bi bi-chevron-down icon-btn"></i>
+                            </div>
+                            <!-- Religion-->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Religion</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Religion">
+                                <i class="bi bi-chevron-down icon-btn"></i>
+                            </div>
+
+                            <!-- Date of Birth -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Date Of Birth</label>
+                                <input type="date" class="form-control">
+                                <i class="bi bi-chevron-down icon-btn"></i>
+                            </div>
+                            <!-- Caste -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Caste</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Caste">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+
+                            <!-- Place of Birth -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Place Of Birth</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Place Of Birth">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                            <!-- Sub Caste -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Sub Caste</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Sub Caste">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                            <!-- Country -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Country</label>
+                                <input type="text" class="form-control" placeholder="Enter Your  Country">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                            <!-- Community -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Community</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Community">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+
+                            <!-- State -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">State</label>
+                                <input type="text" class="form-control" placeholder="Enter Your  State">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+
+                            <!-- Education -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Education</label>
+                                <input type="text" class="form-control" placeholder="Enter Your  Education">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                            <!-- City -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">City</label>
+                                <input type="text" class="form-control" placeholder="Enter Your  City">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                            <!-- Profession -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill"> Profession</label>
+                                <input type="text" class="form-control" placeholder="Enter Your  Profession">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Height -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Height</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Height">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Annual Income</label>
+                                <select class="form-select">
+                                    <option>Select Income</option>
+                                    <option>Less than 5 LPA</option>
+                                    <option>5-10 LPA</option>
+                                    <option>10-20 LPA</option>
+                                    <option>20+ LPA</option>
+                                </select>
+                                <i class="bi bi-chevron-down icon-btn"></i>
+                            </div>
+                            <!-- Weight -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Weight</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Weight">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                           
+                            <!-- <Hobbies -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Hobbies</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Hobbies">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div> 
+
+                             <!-- Bodytype -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Bodytype</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Bodytype">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                            <!-- Alcahol -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Alcahol</label>
+                                <input type="text" class="form-control" placeholder="Alcahol">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+                             <!-- Complexion -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Complexion</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Complexion">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+
+                           
+                            <!-- Interests -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Interests</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Interests">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+
+
+                            <!-- Mother Tongue -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Mother Tongue</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Mother Tongue">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+
+
+
+
+
+
+
+                            <!-- College -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">College Name</label>
+                                <input type="text" class="form-control" placeholder="Enter Your College Name">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Occupation -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Job/Occupation</label>
+                                <input type="text" class="form-control" placeholder="Enter Your Job / Occupation">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Annual Income -->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Family Details -->
+            <div class="accordion-item mt-3">
+                <h2 class="accordion-header">
+                    <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#familyDetails">
+                        Family Details
+                    </button>
+                </h2>
+                <div id="familyDetails" class="accordion-collapse collapse">
+                    <div class="accordion-body bg-light">
+                        <div class="row g-3">
+
+                            <!-- Father's Name -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Father's Name</label>
+                                <input type="text" class="form-control" placeholder="Enter Father's Name">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Father's Occupation -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Father's Occupation</label>
+                                <input type="text" class="form-control" placeholder="Enter Father's Occupation">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Mother's Name -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Mother's Name</label>
+                                <input type="text" class="form-control" placeholder="Enter Mother's Name">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Mother's Occupation -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Mother's Occupation</label>
+                                <input type="text" class="form-control" placeholder="Enter Mother's Occupation">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Brothers -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Total Brothers</label>
+                                <input type="number" class="form-control" placeholder="Enter Number of Brothers">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Sisters -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Total Sisters</label>
+                                <input type="number" class="form-control" placeholder="Enter Number of Sisters">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Married Brothers -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Married Brothers</label>
+                                <input type="number" class="form-control" placeholder="Enter Married Brothers Count">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Married Sisters -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Married Sisters</label>
+                                <input type="number" class="form-control" placeholder="Enter Married Sisters Count">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Siblings -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">No. of Siblings</label>
+                                <select class="form-select">
+                                    <option>Select</option>
+                                    <option>0</option>
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3+</option>
+                                </select>
+                                <i class="bi bi-chevron-down icon-btn"></i>
+                            </div>
+
+                            <!-- Family Status -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Family Status</label>
+                                <select class="form-select">
+                                    <option>Select</option>
+                                    <option>Middle Class</option>
+                                    <option>Upper Middle Class</option>
+                                    <option>Rich</option>
+                                </select>
+                                <i class="bi bi-chevron-down icon-btn"></i>
+                            </div>
+
+                            <!-- Family Location -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Family Location</label>
+                                <input type="text" class="form-control" placeholder="Enter Family Location">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                            <!-- Native Place -->
+                            <div class="col-md-6 d-flex align-items-center field-box">
+                                <label class="form-label flex-fill">Native Place</label>
+                                <input type="text" class="form-control" placeholder="Enter Native Place">
+                                <i class="bi bi-trash-fill text-danger icon-btn"></i>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <style>
+        body {
+            background: #faf7f5;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Accordion Header */
+        .accordion-button {
+            background: #fff7f2;
+            color: #000;
+            font-weight: bold;
+        }
+
+        /* Field Box */
+        .field-box {
+            background: #fff;
+            border-radius: 10px;
+            padding: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .field-box label {
+            font-weight: 500;
+            margin-right: 10px;
+        }
+
+        .field-box .form-control,
+        .field-box .form-select {
+            border: none;
+            box-shadow: none;
+        }
+
+        /* Icon */
+        .icon-btn {
+            position: absolute;
+            right: 15px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .box10 {
+            border-radius: 12px;
+        }
+
+        form .form-control {
+            border-radius: 8px;
+            box-shadow: none;
+            transition: 0.3s;
+        }
+
+        form .form-control:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 6px rgba(0, 123, 255, 0.25);
+        }
+    </style>
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

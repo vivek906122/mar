@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Profile</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar</title>
+  <link rel="stylesheet" href="style1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+    crossorigin="anonymous"></script>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+    <input type="checkbox" id="check">
+    <label for="check" class="checkbtn">
+      <i class="bi bi-list" style="font-size:24px"></i>
+    </label>
+
+    <label for="" class="logo">
+      <!-- <img src="logo-img.png" alt="" height="20px"> -->
+      <span class="logo-head"> Forever</span>
+      Mangalyam</label>
+    <ul>
+      <li><i class="bi bi-house-heart-fill ab"></i><a href="index.html">Home</a></li>
+      <li><i class="bi bi-people-fill ab"></i><a href="matches.html">Matches</a></li>
+      <li><i class="bi bi-person-heart ab"></i><a href="">interests</a></li>
+      <li><i class="bi bi-dice-4-fill ab"></i><a href="service.html">Services</a></li>
+      <li><i class="bi bi-search-heart ab"></i><a href="">Search</a></li>
+      <li><i class="bi bi-bell ab"></i><a href="">Notifications</a></li>
+      <li><a href="">Logout</a></li>
+
+    </ul>
+  </nav>
+
+<div class="container my-5">
+  <div class="profile-wrapper shadow-lg rounded-4 p-4">
+    
+    <!-- Left Column: Photo + Basic Info -->
+    <div class="left-col text-center">
+      <img src="boys2.jpg" alt="Profile Picture" class="profile-pic">
+      <h3 class="mt-3">Rahul Sharma</h3>
+      <p class="text-muted">28 yrs | 5'10"</p>
+      <p><i class="bi bi-geo-alt-fill text-danger"></i> Bangalore, India</p>
+      <button class="btn btn-primary btn-sm mt-2"><i class="bi bi-chat-dots"></i> Send Message</button>
+    </div>
+
+    <!-- Right Column: Details -->
+    <div class="right-col">
+      <h5 class="section-heading">Personal Details</h5>
+      <div class="info-grid">
+        <div><span class="label">DOB:</span> 15 Mar 1996</div>
+        <div><span class="label">Religion:</span> Hindu</div>
+        <div><span class="label">Caste:</span> Brahmin</div>
+        <div><span class="label">Mother Tongue:</span> Hindi</div>
+        <div><span class="label">Manglik:</span> No</div>
+        <div><span class="label">Marital Status:</span> Never Married</div>
+      </div>
+
+      <h5 class="section-heading">Professional Details</h5>
+      <div class="info-grid">
+        <div><span class="label">Education:</span> B.Tech, IIT Delhi</div>
+        <div><span class="label">Occupation:</span> Software Engineer</div>
+        <div><span class="label">Company:</span> Infosys</div>
+        <div><span class="label">Annual Income:</span> ₹15 LPA</div>
+      </div>
+
+      <h5 class="section-heading">Family Details</h5>
+      <div class="info-grid">
+        <div><span class="label">Father:</span> Businessman</div>
+        <div><span class="label">Mother:</span> Homemaker</div>
+        <div><span class="label">Siblings:</span> 1 Brother, 1 Sister</div>
+        <div><span class="label">Native Place:</span> Lucknow</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<style>
+    body {
+  background: #f8f9fa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+@media (max-width: 768px) {
+  .profile-wrapper {
+    display: block !important;
+  }
+}
+.profile-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  background: #fff;
+}
+
+.left-col {
+  border-right: 1px solid #eee;
+  padding-right: 20px;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f0f0f0;
+}
+
+.section-heading {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #444;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 5px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.label {
+  font-weight: 600;
+  color: #333;
+}
+
+</style>
+</body>
+</html>
