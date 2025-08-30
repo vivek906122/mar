@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=\, initial-scale=1.0">
+  <title>Navbar</title>
+  <link rel="stylesheet" href="style1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+    crossorigin="anonymous"></script>
+</head>
+<body>
+  <nav>
+    <input type="checkbox" id="check">
+    <label for="check" class="checkbtn">
+      <i class="bi bi-list" style="font-size:24px"></i>
+    </label>
+
+    <label for="" class="logo">
+      <!-- <img src="logo-img.png" alt="" height="20px"> -->
+      <span class="logo-head"> Forever</span>
+      Mangalyam</label>
+    <ul>
+      <li><i class="bi bi-house-heart-fill ab"></i><a href="index.html">Home</a></li>
+      <li><i class="bi bi-people-fill ab"></i><a href="matches.html">Matches</a></li>
+      <li><i class="bi bi-person-heart ab"></i><a href="pages/inter.html">interests</a></li>
+      <li><i class="bi bi-dice-4-fill ab"></i><a href="service.html">Services</a></li>
+      <li><i class="bi bi-search-heart ab"></i><a href="">Search</a></li>
+      <li><i class="bi bi-bell ab"></i><a href="">Notifications</a></li>
+      <li><a href="">Logout</a></li>
+
+    </ul>
+  </nav>
+  <div class="container py-5">
+
+    <div class="interests-container">
+
+      <!-- Interest 1 -->
+      <div class="interest-card">
+        <img src="girls2.jpg" class="interest-photo" alt="Profile">
+        <div class="interest-info">
+          <h5>Priya Nair</h5>
+          <p class="text-muted mb-1">26 yrs | MBA | Thiruvananthapuram</p>
+          <p class="small">“Family-oriented and ambitious.”</p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-sm btn-primary">View Profile</button>
+            <button class="btn btn-sm btn-outline-success">Accept</button>
+            <button class="btn btn-sm btn-outline-danger">Decline</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interest 2 -->
+      <div class="interest-card">
+        <img src="boys2.jpg" class="interest-photo" alt="Profile">
+        <div class="interest-info">
+          <h5>Rahul Menon</h5>
+          <p class="text-muted mb-1">28 yrs | Engineer | Ernakulam</p>
+          <p class="small">“Loves traveling and fitness.”</p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-sm btn-primary">View Profile</button>
+            <button class="btn btn-sm btn-outline-success">Accept</button>
+            <button class="btn btn-sm btn-outline-danger">Decline</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interest 3 -->
+      <div class="interest-card">
+        <img src="girls3.jpg" class="interest-photo" alt="Profile">
+        <div class="interest-info">
+          <h5>Divya Sharma</h5>
+          <p class="text-muted mb-1">25 yrs | B.Tech | Kochi</p>
+          <p class="small">“Looking for a caring life partner.”</p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-sm btn-primary">View Profile</button>
+            <button class="btn btn-sm btn-outline-success">Accept</button>
+            <button class="btn btn-sm btn-outline-danger">Decline</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <style>
+    body {
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+.interests-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.interest-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.interest-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.interest-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.interest-info h5 {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.interest-info p {
+  margin: 2px 0;
+}
+
+  </style>
+
+</body>
+</html>
